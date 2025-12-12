@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>
+            
+            {{title}}
+        </title>
+    </head>
+<body style="background-color:pink"> 
+   hello{{output}}
+    {%for n in b%}
+    <div>{{forloop.last}} {{n}}</div>
+    {% endfor%}
+
+
+
+    <table border="5">
+        <tr> 
+            <th>
+                name</th>
+              <th>
+                phone
+              </th>
+            </tr>
+            {%for d in dic%}
+            <tr>
+                <td>{{d.name}}</td>
+                <td>{{d.phone}}</td>
+            </tr>
+            {%endfor%}
+        </table>
+        {% if numbers|length > 0%}
+        {%for n in numbers%}
+        {%if n > 20%}
+        <div>{{n}}</div>
+        {%endif%}
+        {%endfor%}
+        {%else%}
+        no data found
+        {%endif%}
+
+         
+
+</body>
+</html>       

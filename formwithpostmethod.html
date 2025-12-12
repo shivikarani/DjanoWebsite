@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>form with post method</title>
+    </head>
+    <body>
+        <form method="post" acton='{% url 'submitForm' %}'>
+            {% csrf_token %}
+            {{form}}
+            {% comment %} <div> 
+                <label for="name"> Name</label>
+                <input type='text' id='name'  value='{{n1}}'name='name' />
+            </div>
+             <div> 
+                <label for="name"> password</label>
+                <input type='text' name='pass' value='{{n2}}'  id='pass' />
+            </div> {% endcomment %}
+            <button type="submit">save</button><br>
+            output
+            <input type="text" value='{{output}}'/>
+        </form> 
+    </body>
+</html>
